@@ -1,0 +1,2 @@
+﻿  UnitTest1.cpp
+D:\програмування\Алгоритмізація та програмовання\Лабораторна робота №8.1.1 it\UnitTest1\UnitTest1.cpp(72,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?
